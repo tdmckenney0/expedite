@@ -6,7 +6,7 @@ App::uses('Xml', 'Utility');
 
 class DocxWriter {
 
-	public static function extractAll(File $file = null) {
+	public static function extractAll(?File $file = null) {
 		if(!empty($file) && $file->exists()) {
 			$temp = TMP . DS . rand(); 
 			$extracted = new Folder($temp, true, 0777); 
@@ -55,7 +55,7 @@ class DocxWriter {
 		}
 	}
 	
-	public static function extract(File $file = null) {
+	public static function extract(?File $file = null) {
 		if($extracted = self::extractAll($file)) {
 			try {
 				$xml = Xml::build($extracted->path . DS . 'word' . DS . 'document.xml');

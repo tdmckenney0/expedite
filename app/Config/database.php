@@ -70,7 +70,7 @@ class DATABASE_CONFIG {
 		'datasource' => 'Database/Sqlite',
 		'persistent' => false,
 		// EXPEDITE_DB lets Docker keep the database on a volume; defaults to the project root.
-		'database' => 'expedite.sqlite',
+		'database' => ROOT . DS . 'expedite.sqlite',
 		'prefix' => '',
 		'encoding' => 'utf8',
 	);
@@ -84,7 +84,7 @@ class DATABASE_CONFIG {
 	public $test = array(
 		'datasource' => 'Database/Sqlite',
 		'persistent' => false,
-		'database' => 'expedite_test.sqlite',
+		'database' => ROOT . DS . 'expedite_test.sqlite',
 		'prefix' => '',
 		'encoding' => 'utf8',
 	);

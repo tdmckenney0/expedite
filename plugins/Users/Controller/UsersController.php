@@ -134,7 +134,7 @@ class UsersController extends ExpeditePluginController {
 	public function isSessionValid() {
 		$this->Auth->allow();
 		if ($this->request->isAjax()) {
-			$this->set('alive', (boolean) AuthComponent::user()); 
+			$this->set('alive', (bool) AuthComponent::user()); 
 			$this->set('_serialize', array('alive'));
 			$this->render();
 		} else {

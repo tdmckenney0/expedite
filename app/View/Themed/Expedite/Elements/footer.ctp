@@ -8,7 +8,7 @@
 		'main'
 	)); ?>
 	
-	<?php if((boolean) AuthComponent::user()): ?>
+	<?php if((bool) AuthComponent::user()): ?>
 		<?php echo $this->Html->script('session.min'); ?>
 	<?php endif; ?>
 	
