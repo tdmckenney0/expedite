@@ -7,6 +7,7 @@ Vendor
 vendor
 app/tmp
 plugins/Documents/Storage
+tests
 Dockerfile
 docker-compose.yml
 .dockerignore

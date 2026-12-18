@@ -103,7 +103,7 @@ class Document extends DocumentsAppModel {
 		}
 	}
 
-	protected function encodeFilename(File $file = null, $ext = null) {
+	protected function encodeFilename(?File $file = null, $ext = null) {
 		if(empty($ext)) {
 			$ext = $file->ext();
 		}
@@ -111,7 +111,7 @@ class Document extends DocumentsAppModel {
 		return $name;
 	}
 
-	protected function moveToStorage(File $file = null, $name = null) {
+	protected function moveToStorage(?File $file = null, $name = null) {
 		if(!empty($file) && !empty($name)) {
 			$name = $this->getPath($name);
 			$file->copy($name, false);
@@ -122,7 +122,7 @@ class Document extends DocumentsAppModel {
 		}
 	}
 
-	protected function parseFile(File $file = null) {
+	protected function parseFile(?File $file = null) {
 		if(!empty($file)) {
 			$this->data['Document'] = array();
 			if(empty($this->data['Document']['description'])) {
