@@ -1,5 +1,5 @@
 {
-    "name": "expedite",
+    "name": "expedite/expedite",
     "require": {
         "cakephp/cakephp": "^2.0.0"
     },
