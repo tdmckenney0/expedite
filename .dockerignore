@@ -1,0 +1,12 @@
+.git
+.idea
+.DS_Store
+*.sqlite
+*.sqlite.tmp
+Vendor
+vendor
+app/tmp
+plugins/Documents/Storage
+Dockerfile
+docker-compose.yml
+.dockerignore

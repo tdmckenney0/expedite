@@ -1,0 +1,13 @@
+services:
+  expedite:
+    build: .
+    ports:
+      - "7070:7070"
+    volumes:
+      - expedite-data:/data
+      - expedite-documents:/app/plugins/Documents/Storage
+    restart: unless-stopped
+
+volumes:
+  expedite-data:
+  expedite-documents:

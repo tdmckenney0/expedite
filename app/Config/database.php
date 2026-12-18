@@ -69,10 +69,17 @@ class DATABASE_CONFIG {
 	public $default = array(
 		'datasource' => 'Database/Sqlite',
 		'persistent' => false,
+		// EXPEDITE_DB lets Docker keep the database on a volume; defaults to the project root.
 		'database' => 'expedite.sqlite',
 		'prefix' => '',
 		'encoding' => 'utf8',
 	);
+
+	public function __construct() {
+		if (getenv('EXPEDITE_DB')) {
+			$this->default['database'] = getenv('EXPEDITE_DB');
+		}
+	}
 
 	public $test = array(
 		'datasource' => 'Database/Sqlite',
