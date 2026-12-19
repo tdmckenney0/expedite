@@ -22,7 +22,7 @@ class TemplateTest extends CakeTestCase {
  *
  * @return void
  */
-	public function setUp() {
+	public function setUp(): void {
 		parent::setUp();
 		$this->Template = ClassRegistry::init('Templates.Template');
 	}
@@ -32,7 +32,7 @@ class TemplateTest extends CakeTestCase {
  *
  * @return void
  */
-	public function tearDown() {
+	public function tearDown(): void {
 		unset($this->Template);
 
 		parent::tearDown();
