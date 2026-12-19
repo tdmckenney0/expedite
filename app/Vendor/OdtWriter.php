@@ -6,7 +6,7 @@ App::uses('Xml', 'Utility');
 
 class OdtWriter {
 	
-	protected static function __extractODT(File $file = null) {
+	protected static function __extractODT(?File $file = null) {
 		if(!empty($file) && $file->exists()) {
 			$temp = TMP . DS . rand();
 			$extracted = new Folder($temp, true, 0777);
@@ -55,7 +55,7 @@ class OdtWriter {
 		}
 	}
 	
-	public static function extract(File $file = null) {
+	public static function extract(?File $file = null) {
 		if($extracted = self::__extractODT($file)) {
 			try {
 				$xml = Xml::build($extracted->path . DS . 'content.xml');
@@ -77,7 +77,7 @@ class OdtWriter {
 		}
 	}
 	
-	public static function InsertHtmlDocument($html = null, SimpleXMLElement $position = null) {
+	public static function InsertHtmlDocument($html = null, ?SimpleXMLElement $position = null) {
 		if( !empty($html) && ($position instanceof SimpleXMLElement) ) {
 			if($xml = Xml::build(self::HtmlToOdt($html))) {
 
